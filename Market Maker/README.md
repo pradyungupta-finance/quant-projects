@@ -1,4 +1,4 @@
-# Market-making simulator
+# Market making simulator
 
 **Question:** can a market maker that can’t see the true value learn it from customer orders?
 
@@ -17,7 +17,7 @@ Average final profit over 500 runs (spread 2, skew 0.3, seed 1):
 | 0 | 45 |
 | 0.5 | 390 |
 | 1 | 449 |
-| 3 | 65 |
+| 2 | 310 |
 
 Never updating leaves quotes incorrect for the market, updating too much overreacts to single customers.
 
@@ -25,5 +25,5 @@ Never updating leaves quotes incorrect for the market, updating too much overrea
 - A made up market: results apply only to these settings.
 - No competitors, one item per trade, no fees.
 - No informed traders in this version (next step).
-- The guess update is a simple rule inspired by the Glosten-Milgrom idea, not the full model.
+- The guess update is an elementary rule.
 
